@@ -1,0 +1,20 @@
+{
+  "name": "nanopb",
+  "package": "nanopb",
+  "version": "1.0.0",
+  "title": "مكتبة nanopb — مكتبة nanopb للغة APL للغة APL",
+  "description": "مكتبة nanopb للغة APL. كلمات عربية للغة APL تلف حزمة nanopb.",
+  "entry": "nanopb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nanopb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nanopb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nanopb"
+}
