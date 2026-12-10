@@ -3,7 +3,7 @@
  "package": "nanopb",
  "version": "1.0.0",
  "title": "مكتبة nanopb للغة APL",
- "description": "مكتبة nanopb للغة APL. كلمات عربية للغة APL تلف حزمة nanopb.",
+ "description": "بروتوكول Protocol Buffers صغير الحجم للأنظمة المدمجة بأسماء عربية: توليد الشيفرة وتحليل الملفات.",
  "entry": "nanopb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
