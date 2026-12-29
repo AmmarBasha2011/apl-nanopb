@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة nanopb للغة APL
 
 مكتبة nanopb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nanopb`.
